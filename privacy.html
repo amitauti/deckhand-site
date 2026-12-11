@@ -5,179 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy — Deckhand</title>
   <meta name="description" content="Deckhand Privacy Policy. True local-first architecture: no accounts, no tracking, no analytics, no third-party servers.">
-  <style>
-    :root {
-      --bg: #0E1B2A;
-      --card-bg: #1C2B3A;
-      --surface: #25384B;
-      --border: #2D4257;
-      --brass: #D9A441;
-      --brass-light: #F3D078;
-      --fog: #C9D3DC;
-      --muted: #7D8F9F;
-      --teal: #4FB3A9;
-      --red: #E5533D;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      background-color: var(--bg);
-      color: var(--fog);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.65;
-      padding: 2rem 1rem;
-    }
-
-    .container {
-      max-width: 800px;
-      margin: 0 auto;
-    }
-
-    header {
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 2rem;
-      margin-bottom: 2.5rem;
-    }
-
-    .brand-mark {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.75rem;
-      text-decoration: none;
-      color: #fff;
-      font-weight: 700;
-      font-size: 1.25rem;
-      margin-bottom: 1.25rem;
-    }
-
-    .brand-mark .cleat-glyph {
-      color: var(--brass);
-      font-size: 1.5rem;
-      line-height: 1;
-    }
-
-    h1 {
-      color: #FFFFFF;
-      font-size: 2.25rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin-bottom: 0.5rem;
-    }
-
-    .effective-date {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .highlight-box {
-      background: rgba(79, 179, 169, 0.1);
-      border-left: 4px solid var(--teal);
-      border-radius: 4px;
-      padding: 1.25rem;
-      margin: 2rem 0;
-      color: #FFFFFF;
-    }
-
-    .highlight-box strong {
-      color: var(--teal);
-    }
-
-    section {
-      margin-bottom: 2.5rem;
-    }
-
-    h2 {
-      color: #FFFFFF;
-      font-size: 1.4rem;
-      font-weight: 600;
-      margin-top: 1.5rem;
-      margin-bottom: 0.75rem;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    h2::before {
-      content: "›";
-      color: var(--brass);
-      font-weight: bold;
-    }
-
-    p {
-      margin-bottom: 1rem;
-    }
-
-    ul {
-      margin: 0.75rem 0 1.25rem 1.5rem;
-    }
-
-    li {
-      margin-bottom: 0.5rem;
-    }
-
-    li strong {
-      color: #FFFFFF;
-    }
-
-    .card {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 1.5rem;
-      margin: 1.5rem 0;
-    }
-
-    a {
-      color: var(--brass-light);
-      text-decoration: none;
-      border-bottom: 1px dotted var(--brass);
-      transition: color 0.2s ease;
-    }
-
-    a:hover {
-      color: #FFFFFF;
-      border-bottom-style: solid;
-    }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding-top: 2rem;
-      margin-top: 3.5rem;
-      font-size: 0.9rem;
-      color: var(--muted);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-
-    .footer-links {
-      display: flex;
-      gap: 1.5rem;
-    }
-
-    @media (max-width: 600px) {
-      h1 { font-size: 1.85rem; }
-      body { padding: 1.5rem 1rem; }
-      .footer-links { flex-direction: column; gap: 0.5rem; }
-    }
-  </style>
-<link rel="icon" type="image/png" href="icon/favicon.png">
-  <link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/theme.css">
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
   <div class="container">
     <header>
       <a href="index.html" class="brand-mark">
-        <img src="icon/favicon.png" alt="" width="28" height="28" style="border-radius:7px;vertical-align:middle;margin-right:8px"> Deckhand
+        <svg class="mark" aria-hidden="true" viewBox="0 0 120 78" fill="currentColor"><polygon points="0,0 16,0 38,28.5 16,57 0,57 22,28.5"/><rect x="62" y="65" width="58" height="13"/></svg> Deckhand
       </a>
       <h1>Privacy Policy</h1>
-      <p class="effective-date">Effective Date: November 9, 2026</p>
+      <p class="effective-date">Effective Date: December 10, 2026</p>
     </header>
 
     <div class="highlight-box">
@@ -192,6 +32,7 @@
         <li><strong>No Account Required:</strong> Deckhand functions completely without user registration, profiles, or authentication against our infrastructure.</li>
         <li><strong>No Analytics or Tracking:</strong> There are zero third-party telemetry, analytics, ad networks, or crash-reporting SDKs bundled in Deckhand (no Firebase, no Mixpanel, no Sentry, no Google Analytics, no Facebook SDK).</li>
         <li><strong>No Terminal Content Access:</strong> The developer has no access to the commands you run, output produced, directory trees, files edited, or server responses.</li>
+        <li><strong>Feedback Is Sent By You:</strong> If you choose Request a feature or Report a problem in Settings, your own mail app opens with a draft; feedback email is sent only by you, through your own mail app, and Deckhand sends nothing automatically.</li>
       </ul>
     </section>
 
@@ -199,9 +40,11 @@
       <h2>2. Direct Peer-to-Peer Communication</h2>
       <p>Deckhand is an SSH client. When you connect to a server:</p>
       <ul>
-        <li>All network communication occurs directly between your iOS/iPadOS device and the remote SSH host(s) specified by you.</li>
-        <li>Traffic is encrypted end-to-end using standard, cryptographically audited SSH protocols (RFC 4251-4254).</li>
+        <li>All of Deckhand's own network communication occurs directly between your iOS/iPadOS device and the remote SSH host(s) specified by you, with one exception that happens only if you ask for it: downloading the optional Cohere Nano speech model from huggingface.co (section 5).</li>
+        <li>Traffic is encrypted end-to-end using the standard SSH protocol (RFC 4251-4254).</li>
         <li>If you use an overlay mesh network such as Tailscale or WireGuard, your traffic traverses that network directly according to your private network configuration. Deckhand introduces no intermediate relays.</li>
+        <li><strong>Photos and Files You Send:</strong> From a connected session you can send a picture (the Image button, or pasting one) or, from the Files menu, photos, videos and files to your own SSH host, and download a file from it, over the same SSH connection. A picture is previewed before it is sent and stays on your server until you delete it. Deckhand reads the clipboard only when you paste. Photos are chosen in Apple's system photo picker, so Deckhand receives only the items you pick and has no access to your photo library. A temporary copy is kept in the app's private temporary storage for the transfer, which iOS clears from time to time. Nothing is sent to the developer or any third party.</li>
+        <li><strong>Tailscale Hint:</strong> To tell you that Tailscale looks off, Deckhand reads the list of network addresses on your device. The check happens on the device and sends nothing.</li>
       </ul>
     </section>
 
@@ -211,8 +54,9 @@
         <p>All sensitive credentials and connection metadata remain strictly on your physical device:</p>
         <ul>
           <li><strong>Secure Enclave Keys:</strong> When you generate a Secure Enclave key (NIST P-256), the private key is generated and stored inside your device's dedicated hardware Secure Enclave. The private key material cannot be exported, copied, or backed up.</li>
-          <li><strong>Imported SSH Keys & Passwords:</strong> Keys and passwords are saved in the iOS Keychain with <code>kSecAttrAccessibleWhenUnlockedThisDeviceOnly</code>, preventing them from transferring to other devices or syncing via standard unencrypted backups.</li>
+          <li><strong>Imported SSH Keys & Passwords:</strong> Passwords are saved in the iOS Keychain with <code>kSecAttrAccessibleWhenUnlockedThisDeviceOnly</code>, and imported SSH keys with a this-device-only Keychain class that also requires a device passcode, so neither syncs to iCloud, transfers to other devices or travels in backups.</li>
           <li><strong>Host Configuration:</strong> Server addresses, port numbers, labels, and pinned host-key fingerprints are stored in local application sandboxed files with complete file protection (<code>NSFileProtectionComplete</code>), remaining encrypted at rest while the device is locked.</li>
+          <li><strong>Diagnostics Log:</strong> The app keeps a short log of connection, lock and agent events on your device (Settings &rsaquo; Diagnostics). It leaves the device only if you copy or share it yourself.</li>
         </ul>
       </div>
     </section>
@@ -227,32 +71,57 @@
     </section>
 
     <section>
-      <h2>5. Clipboard & Screen Privacy</h2>
+      <h2>5. Voice Input (Microphone)</h2>
+      <p>Voice input is optional and the app works fully without it:</p>
+      <ul>
+        <li>The microphone is open only while you are recording. iOS asks for permission the first time.</li>
+        <li>Speech is turned into text on your device, by Whisper, an open-source speech model (MIT licence) that is included in the app itself, by Apple's on-device speech model, or by the experimental Cohere Nano model, as you choose in Settings. Neither audio nor text is sent to the developer, to Apple, to Hugging Face, or to any third party, and audio is not saved.</li>
+        <li>The text is sent to your SSH host only when you tap Insert or Insert &amp; Submit, when you say the optional submit phrase ("okay send" by default; you can turn it off or change it in Settings) at the very end of a recording, or, if you turn on Fastest mode in Settings, when the words are ready after you stop recording. Insert &amp; Submit and the spoken phrase also press Return; Insert alone never does. A misheard word sent this way will run as typed, so use them only where that is safe.</li>
+        <li>The Whisper speech model (about 190 MB) is part of the app download. Whisper needs no download and no network. Only if you choose Apple's engine, the first time you use a voice language iOS itself may download Apple's speech model from Apple.</li>
+        <li><strong>Optional model download:</strong> the experimental Cohere Nano engine needs a speech model (386 MB, Apache-2.0) that is not part of the app. Deckhand downloads it from huggingface.co only when you tap Download (or Resume), after a screen that says so. If you never do, nothing is downloaded, and you can instead load the file yourself. The request is a plain HTTPS request for that one file: it carries no account, cookie, identifier of yours, audio or text. As with any download, Hugging Face and the file servers it redirects to receive your IP address and the standard request headers iOS sends, under <a href="https://huggingface.co/privacy">Hugging Face's privacy policy</a>. The file is checked against a fixed checksum, stored inside the app, excluded from backups, and can be deleted in Settings. Transcription with it happens entirely on your device.</li>
+        <li>For comparing engines, the diagnostics log on your device records, after each Whisper or Cohere Nano dictation, which engine ran, how many seconds of audio it heard, how long loading and transcribing took, and the app's peak memory. It holds no audio and no words.</li>
+        <li>When you correct a misheard word in the voice strip, the app can remember the fix (for example "pie dust" to "pytest") and apply it to later transcripts. This word-fix list is a file on your device in protected storage, is not backed up, and is never sent anywhere. You can view, edit, delete or clear it in Settings.</li>
+        <li>Voice settings (engine, language, submit phrase, how long a pause ends a recording) are stored on your device. When the stop wait is set to Automatic, the app keeps a short rolling list of how long your pauses were, in seconds, to choose that wait. It holds no audio and no words and is never sent anywhere.</li>
+        <li>The input level meter and recording timer are shown on screen only; nothing else about your voice is stored.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Links and the In-App Browser</h2>
+      <ul>
+        <li>When you tap a web link (http or https) in terminal output, it opens in a sheet over the terminal using Apple's system in-app browser (Safari View Controller). That browser is run by iOS, not by Deckhand: Deckhand cannot see the pages you visit, your browsing history, or anything you type there, and collects nothing about links.</li>
+        <li>Links that a program embeds in its output ask you before they open, and you can turn tap-to-open off in Settings. Opening a web link makes iOS contact that website, like any browser. The only web request Deckhand's own code ever makes is the optional model download described in section 5.</li>
+        <li>Settings &rsaquo; Feedback &rsaquo; Support and FAQ opens our public support page (hosted on GitHub Pages) in the same in-app browser, only when you tap it. It is the only web page Deckhand opens by itself.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Clipboard & Screen Privacy</h2>
       <ul>
         <li><strong>Local-Only Clipboard:</strong> When copying text from terminal sessions, Deckhand tags clipboard data as local-only, preventing universal clipboard synchronization across your other devices.</li>
-        <li><strong>Expiring Pasteboard:</strong> Terminal copies automatically expire and clear from the pasteboard after a configurable timeout (default: 60 seconds).</li>
+        <li><strong>Expiring Pasteboard:</strong> Terminal copies automatically expire and clear from the pasteboard after a configurable timeout (default: 90 seconds).</li>
         <li><strong>App Switcher Masking:</strong> When Deckhand moves to the background or the iOS App Switcher is activated, the application window is obscured with a privacy shield to prevent shoulder-surfing and thumbnail capture of terminal contents.</li>
       </ul>
     </section>
 
     <section>
-      <h2>6. Cloud Synchronization Policy</h2>
+      <h2>8. Cloud Synchronization Policy</h2>
       <p><strong>Cloud synchronization is NOT included in version 1.0.</strong> Your host configurations, keys, and session settings remain solely on the device where they were created.</p>
       <p>If optional host-metadata synchronization is introduced in future releases, it will be strictly opt-in, will utilize your personal private Apple iCloud database (CloudKit), and will synchronize non-sensitive connection metadata only (e.g., hostnames, labels, and ports). Private keys and passwords will never be synchronized to any cloud service.</p>
     </section>
 
     <section>
-      <h2>7. Children's Privacy</h2>
+      <h2>9. Children's Privacy</h2>
       <p>Deckhand does not address or collect data from anyone, including children under the age of 13. The application is rated 4+ as a general utility tool with no user-generated social content.</p>
     </section>
 
     <section>
-      <h2>8. Policy Updates</h2>
+      <h2>10. Policy Updates</h2>
       <p>We may update this Privacy Policy from time to time. Any revisions will be reflected on this page with an updated "Effective Date." Since Deckhand collects no email addresses or contact details, we encourage users to review this page periodically.</p>
     </section>
 
     <section>
-      <h2>9. Contact Us</h2>
+      <h2>11. Contact Us</h2>
       <p>If you have any questions, feedback, or concerns regarding this Privacy Policy or our security practices, please contact us directly:</p>
       <p><strong>Email:</strong> <a href="mailto:amitauti.media@gmail.com">amitauti.media@gmail.com</a></p>
     </section>
